@@ -1,59 +1,50 @@
 {
-  "retrieved": "2026-10-16",
-  "note": "Third-party reference imagery, not MMBS experimental results. The hero shows HEK-293 cell culture; the glioblastoma card uses a separate histology micrograph.",
+  "retrieved": "2026-12-05",
+  "note": "The website shows only lab-produced media (logo and portraits) plus figures from Dr. Maity's own open-access papers, reproduced under CC BY 4.0. No stock or third-party reference imagery is used.",
   "assets": [
     {
       "files": [
-        "assets/video/cell-culture.mp4",
-        "assets/images/cell-culture.jpg"
+        "assets/images/publications/PUB-002.jpg"
       ],
-      "title": "HEK-293 cells growing in fluid-walled culture",
-      "authors": "Edmond J. Walsh, Alexander Feuerborn, James H. R. Wheeler, Ann Na Tan, William M. Durham, Kevin R. Foster and Peter R. Cook",
-      "source": "https://doi.org/10.1038/s41467-017-00846-4",
-      "sourceFile": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Microfluidics-with-fluid-walls-41467_2017_846_MOESM11_ESM.ogv",
-      "sourceDescription": "Supplementary Movie 8 (MediaObjects file MOESM11), Microfluidics with fluid walls, Nature Communications 8, 816 (2017).",
+      "title": "Figure 1: Carbon nanotube microelectrode arrays enable scalable and accessible electrophysiological recordings of cerebral organoids",
+      "authors": "Navya Mishra, Rajaram Kaveti, Pei Liu, et al. (incl. Surjendu Maity)",
+      "source": "https://doi.org/10.1038/s44328-026-00088-9",
       "license": "CC BY 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
-      "changes": "Full recording transcoded to H.264 MP4 at 960px wide without audio. Poster/still extracted at 2 seconds and resized to 960px. Website may crop the display and add dark overlays."
+      "changes": "Downloaded 2026-12-05 from the open-access version (PMC open-access dataset or Springer Nature). Resized to at most 1400 px and re-encoded as JPEG; not cropped or otherwise altered."
     },
     {
       "files": [
-        "assets/images/fluid-circuit.jpg"
+        "assets/images/publications/PUB-016.jpg"
       ],
-      "title": "Mixing colored liquids in a fluid-walled microfluidic circuit",
-      "authors": "Edmond J. Walsh, Alexander Feuerborn, James H. R. Wheeler, Ann Na Tan, William M. Durham, Kevin R. Foster and Peter R. Cook",
-      "source": "https://doi.org/10.1038/s41467-017-00846-4",
-      "sourceFile": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Microfluidics-with-fluid-walls-41467_2017_846_MOESM8_ESM.ogv",
-      "sourceDescription": "Supplementary Movie 5 (MediaObjects file MOESM8), Microfluidics with fluid walls, Nature Communications 8, 816 (2017).",
+      "title": "Figure 1: Engineered Vasculature for Cancer Research and Regenerative Medicine",
+      "authors": "Huu Tuan Nguyen, Arne Peirsman, Zuzana Tirpakova, et al. (incl. Surjendu Maity)",
+      "source": "https://doi.org/10.3390/mi14050978",
       "license": "CC BY 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
-      "changes": "Still extracted at 2 seconds, resized to 960px wide and saved as JPEG. Display cropping and hero dark overlay."
+      "changes": "Downloaded 2026-12-05 from the open-access version (PMC open-access dataset or Springer Nature). Resized to at most 1400 px and re-encoded as JPEG; not cropped or otherwise altered."
     },
     {
       "files": [
-        "assets/images/t-lymphocyte.jpg"
+        "assets/images/publications/PUB-017.jpg"
       ],
-      "title": "T Lymphocyte known as a T cell - 2231",
-      "authors": "NIAID",
-      "source": "https://www.flickr.com/photos/54591706@N02/54121207473/",
-      "sourceFile": "https://upload.wikimedia.org/wikipedia/commons/7/7a/T_Lymphocyte_known_as_a_T_cell_-_2231.jpg",
-      "licenseEvidence": "https://commons.wikimedia.org/wiki/File:T_Lymphocyte_known_as_a_T_cell_-_2231.jpg",
-      "sourceDescription": "Colorized scanning electron micrograph of a healthy T lymphocyte (teal). Colorization is part of the source, not generative AI.",
-      "license": "CC BY 2.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
-      "changes": "Resized to 960px wide and JPEG-compressed. Display cropping and hero dark overlay."
+      "title": "Graphical abstract: Recent advances in biopolymer-based hemostatic materials",
+      "authors": "Marvin Mecwan, Jinghang Li, Natashya Falcone, et al. (incl. Surjendu Maity)",
+      "source": "https://doi.org/10.1093/rb/rbac063",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "changes": "Downloaded 2026-12-05 from the open-access version (PMC open-access dataset or Springer Nature). Resized to at most 1400 px and re-encoded as JPEG; not cropped or otherwise altered."
     },
     {
       "files": [
-        "assets/images/glioblastoma-histology.jpg"
+        "assets/images/publications/PUB-028.jpg"
       ],
-      "title": "Glioblastoma - high mag",
-      "authors": "Nephron",
-      "source": "https://commons.wikimedia.org/wiki/File:Glioblastoma_-_high_mag.jpg",
-      "sourceFile": "https://upload.wikimedia.org/wikipedia/commons/7/74/Glioblastoma_-_high_mag.jpg",
-      "license": "CC BY-SA 3.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-      "changes": "Resized to 960px and JPEG-compressed; display-cropped. This adapted image is distributed under CC BY-SA 3.0."
+      "title": "Figure 1: Multimodal chemo-/magneto-/phototaxis of 3G CNT-bots to power fuel cells",
+      "authors": "Shirsendu Mitra, Nirmal Roy, Surjendu Maity, Dipankar Bandyopadhyay",
+      "source": "https://doi.org/10.1038/s41378-019-0122-x",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "changes": "Downloaded 2026-12-05 from the open-access version (PMC open-access dataset or Springer Nature). Resized to at most 1400 px and re-encoded as JPEG; not cropped or otherwise altered."
     }
   ]
 }

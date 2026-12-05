@@ -1,33 +1,47 @@
 {
   "lab": {
-    "fullName": "Microfluidics, Materials, Bio-interfaces & Sensing Laboratory",
-    "intro": "We study how cells and tissues behave in engineered environments. Our work brings together microfluidics, biomaterials and biosensing to build laboratory models for studying disease and evaluating treatments.",
+    "fullName": "Microfluidics, Materials, Biointerfaces & Sensing (MMBS) Laboratory",
+    "intro": "MMBS Laboratory develops microengineered tissue models, functional biomaterials and integrated sensing systems to investigate human disease, evaluate therapies and advance precision healthcare through experimental and computational engineering.",
+    "welcome": "Welcome to MMBS Laboratory, where we explore how engineering can help us understand human biology and develop better tools for biomedical research.",
     "about": [
-      "The MMBS Laboratory is based in the Department of Chemical Engineering at IIT Kharagpur and is led by Dr. Surjendu Maity. We develop lab-on-a-chip devices, organ-on-a-chip models, bioprinted tissues and sensing systems for biomedical research.",
-      "A central question in our work is how the physical environment influences biological behaviour. We combine experiments with computational models to study fluid flow and the movement of nutrients and drugs through small devices and engineered tissues.",
-      "Our research spans cancer, immune responses, tissue engineering and regenerative medicine. We welcome collaborations with researchers in universities, hospitals, research institutes and industry."
+      "The MMBS Laboratory, established in the Department of Chemical Engineering at IIT Kharagpur, undertakes interdisciplinary research at the interface of chemical engineering, materials science, microfabrication, biology, sensors, medicine and computational modelling. The laboratory develops advanced experimental and computational platforms for biomedical research, disease modelling, therapeutic evaluation and precision healthcare.",
+      "Research at the MMBS Laboratory integrates microfluidics, lab-on-a-chip and organ-on-a-chip technologies, 3D bioprinting, biomaterials, biointerfaces, biosensors, multiphysics simulations and artificial intelligence/machine learning. A major objective is to engineer physiologically relevant in vitro systems that reproduce key structural, biochemical, mechanical and transport characteristics of human tissues.",
+      "The MMBS Laboratory welcomes interdisciplinary collaborations with researchers, clinicians, hospitals, research institutions and industry."
     ],
-    "joining": "We welcome enquiries from B.Tech and M.Tech students, prospective PhD scholars and postdoctoral researchers. If your interests overlap with our research, email Dr. Maity with your CV and a short statement describing the work you would like to pursue.",
+    "mission": "Our mission is to build experimentally tractable models of human physiology that connect engineering with biomedical research. We seek to combine controlled microscale fluid transport, tailored materials, cellular interfaces and quantitative sensing to investigate disease mechanisms and therapeutic responses. Our long-term vision is to develop reliable microphysiological platforms that incorporate computational modelling and AI/ML analysis, supporting drug discovery, personalised medicine and accessible diagnostics. We aim to foster interdisciplinary training and collaboration across engineering, biology and clinical research, while establishing the reproducibility and relevance of each platform before making translational claims.",
+    "questions": [
+      "How can engineered tissue environments reproduce relevant human physiology?",
+      "How do flow, mechanics and cell interactions influence disease and drug response?",
+      "How can integrated sensors quantify these processes?"
+    ],
+    "joining": "We welcome enquiries from researchers interested in microfluidics, materials, biointerfaces and sensing, including undergraduate, postgraduate, doctoral and postdoctoral researchers. Please email Dr. Maity with your CV and a brief statement of your research interests. Doctoral admission follows IIT Kharagpur’s institutional application process.",
+    "collaboration": "For research collaboration, industry partnerships or enquiries about the laboratory’s capabilities, please email Dr. Maity with your research interests and the collaboration you have in mind.",
     "quote": "",
     "quoteAttribution": "",
     "pillars": [
       {
         "title": "Microfluidics",
-        "summary": "Controlling fluids, cells and reagents within small devices."
+        "summary": "Engineer microscale flow environments for tissue models and analytical devices.",
+        "overview": "Research at the MMBS Laboratory integrates microfluidics, lab-on-a-chip and organ-on-a-chip technologies to engineer physiologically relevant in vitro systems that reproduce key structural, biochemical, mechanical and transport characteristics of human tissues."
       },
       {
         "title": "Materials",
-        "summary": "Biomaterials and printed structures that support cells and tissues."
+        "summary": "Develop functional materials for biofabrication and biomedical devices.",
+        "overview": "Research in biomaterials and biointerfaces focuses on the design and characterisation of functional materials for tissue models, biomedical devices and regenerative applications, including 3D bioprinted tissue constructs."
       },
       {
         "title": "Bio-interfaces",
-        "summary": "Understanding how cells respond to their surroundings."
+        "summary": "Study interactions between cells, engineered materials and tissue environments.",
+        "overview": "The laboratory develops organ-on-a-chip and microphysiological systems, 3D bioprinted tissue constructs, spheroid/organoid-based models and disease-specific platforms. These systems are used to investigate cell–cell and cell–matrix interactions, disease progression, drug response, immunotherapy, tissue engineering and regenerative medicine."
       },
       {
         "title": "Sensing",
-        "summary": "Measuring biological signals within experimental systems."
+        "summary": "Integrate quantitative measurements with biomedical devices.",
+        "overview": "The laboratory develops biosensing and bioelectronic platforms for diagnostics, biomedical monitoring and point-of-care testing (POCT). These systems integrate microfluidics, surface functionalisation, advanced materials, and electrical, electrochemical or optical transduction for rapid and sensitive biomarker detection."
       }
-    ]
+    ],
+    "computation": "Experimental studies are complemented by multiscale computational modelling, multiphysics simulations and AI/ML-based approaches for analysing transport phenomena, cellular behaviour, tissue mechanics, biomedical signals and complex biological data.",
+    "aboutSource": "https://www.iitkgp.ac.in/department/CH/faculty/ch-surjendu"
   },
   "researchByTitle": {
     "Organ-on-a-Chip & Microphysiological Systems": {
@@ -63,68 +77,155 @@
   },
   "projectsByTitle": {
     "Lymph node-on-a-chip for cancer vaccines": {
-      "description": "A model of the lymph-node paracortex for studying how age affects immune responses to cancer vaccines. The published study used cells from young and older mice to compare antigen presentation, T-cell activation and responses against cancer cells.",
+      "category": "earlier",
+      "themes": [
+        "Microfluidics",
+        "Bio-interfaces"
+      ],
+      "status": "Earlier research by the PI (Terasaki Institute / Duke University)",
+      "description": "A lymph node paracortex-inspired organ-on-a-chip that models three steps of a cancer vaccine response: antigen presentation, antigen-specific T-cell activation and killing of cancer cells. Using immune cells from young and older mice, the study found weaker antigen presentation, T-cell activation and cancer-cell killing with older cells. These age-related differences were detected on the chip but not in conventional 2D cultures, and matched responses in young and older mice.",
       "url": "https://doi.org/10.1039/D5LC00533G",
       "linkLabel": "Read the study",
-      "illustration": "assets/images/t-lymphocyte.jpg",
-      "imageAlt": "Colorized scanning electron micrograph of a healthy human T lymphocyte",
-      "imageCaption": "T lymphocyte (colorized SEM)",
-      "imageCredit": "NIAID",
-      "imageSource": "https://www.flickr.com/photos/54591706@N02/54121207473/",
-      "imageLicense": "CC BY 2.0",
-      "imageLicenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+      "press": [
+        {
+          "label": "Terasaki Institute press release (4 Dec 2025)",
+          "url": "https://terasaki.org/institute/news/pr/new-organ-on-a-chip-platform-allows-the-testing-of-cancer-vaccine-efficacy-in-aging-populations.html"
+        },
+        {
+          "label": "EurekAlert!",
+          "url": "https://www.eurekalert.org/news-releases/1108467"
+        }
+      ]
     },
     "Glioblastoma-on-a-chip": {
-      "description": "A 3D model that reproduces key mechanical properties of brain tissue to study glioblastoma drug resistance. Published work examines how pericytes, cells associated with blood vessels, influence tumour responses to temozolomide.",
+      "category": "earlier",
+      "themes": [
+        "Microfluidics",
+        "Materials",
+        "Bio-interfaces"
+      ],
+      "status": "Earlier research by the PI (Terasaki Institute / Duke University)",
+      "description": "A 3D glioblastoma model built in a hydrogel that mimics the mechanical properties of brain tissue. Tumour spheroids from three glioblastoma cell lines were cultured with or without pericytes, cells that line blood vessels. Pericytes increased resistance to the chemotherapy drug temozolomide by about 22–32%, together with a 160-fold rise in pericyte expression of the signalling molecule CCL5.",
       "url": "https://doi.org/10.1016/j.actbio.2025.05.038",
       "linkLabel": "Read the study",
-      "illustration": "assets/images/glioblastoma-histology.jpg",
-      "imageAlt": "High-magnification HPS-stained glioblastoma tissue micrograph",
-      "imageCaption": "Glioblastoma histology (HPS stain)",
-      "imageCredit": "Nephron / Wikimedia Commons",
-      "imageSource": "https://commons.wikimedia.org/wiki/File:Glioblastoma_-_high_mag.jpg",
-      "imageLicense": "CC BY-SA 3.0",
-      "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+      "press": [
+        {
+          "label": "Terasaki Institute press release (27 May 2025)",
+          "url": "https://terasaki.org/institute/news/pr/terasaki-institute-researchers-develop-a-3d-microphysiological-system-modeling-pericyte-induced-chemoresistance-in-glioblastoma"
+        },
+        {
+          "label": "EurekAlert!",
+          "url": "https://www.eurekalert.org/news-releases/1085224"
+        }
+      ]
     },
     "Vascularized organ & tumor chips": {
       "title": "Vascularised organ and tumour chips",
-      "description": "This research direction brings blood-vessel networks into brain and tumour organoid models. Work with collaborators at Duke University School of Medicine explores ageing, neuroinflammation and drug testing in immuno-oncology.",
-      "linkLabel": "Lab research overview",
-      "illustration": "assets/images/fluid-circuit.jpg",
-      "imageAlt": "Colored liquids flowing through a fluid-walled microfluidic circuit in a Petri dish",
-      "imageCaption": "Fluid-walled microfluidic circuit",
-      "imageCredit": "Walsh et al. (2017)",
-      "imageSource": "https://doi.org/10.1038/s41467-017-00846-4",
+      "category": "earlier",
+      "themes": [
+        "Microfluidics",
+        "Bio-interfaces"
+      ],
+      "status": "Earlier research by the PI (Terasaki Institute / Duke University)",
+      "description": "Engineering perfusable blood-vessel networks into tissue and tumour models. Published work includes a vascularised liver-tumour model for testing embolic agents (Biofabrication, 2025), a review of engineered vasculature for cancer research and regenerative medicine (Micromachines, 2023), and patient-specific vascularised lung tumour organoids for tumour–immune profiling (preprint, 2026).",
+      "url": "https://doi.org/10.1088/1758-5090/adfbc3",
+      "linkLabel": "Read the embolization-on-a-chip study",
+      "illustration": "assets/images/publications/PUB-016.jpg",
+      "imageAlt": "Diagram comparing top-down approaches (cell sheets, laser degradation, 3D bioprinting and sacrificial moulding) with bottom-up approaches (hydrogels, microfluidics, and vascularised organoid and tumour models) for engineering blood vessels.",
+      "imageCaption": "Methods for creating in vitro vasculature (Fig. 1)",
+      "imageCredit": "Nguyen, …, Maity et al. (2023)",
+      "imageSource": "https://doi.org/10.3390/mi14050978",
       "imageLicense": "CC BY 4.0",
-      "imageLicenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+      "imageLicenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "imageFit": "contain",
+      "imageNote": "Figure from a review co-authored by Dr. Maity; resized, not cropped."
     }
   },
   "peopleByName": {
     "Dr. Surjendu Maity": {
-      "role": "Assistant Professor Grade-I, Department of Chemical Engineering, IIT Kharagpur · Principal Investigator",
-      "bio": "Dr. Maity leads the MMBS Laboratory. His research centres on microfluidic devices, organ-on-a-chip models and biosensors. He earned his PhD in nanotechnology and a master's degree in chemical engineering at IIT Guwahati, followed by postdoctoral research at the Terasaki Institute for Biomedical Innovation and Duke University.",
-      "timeline": [
-        {
-          "label": "PhD",
-          "text": "Nanotechnology, IIT Guwahati, with Prof. Dipankar Bandyopadhyay. His thesis examined the transport, sensing and mixing of nanoscale objects in microfluidic reactors."
-        },
-        {
-          "label": "Postdoc",
-          "text": "Terasaki Institute for Biomedical Innovation, Los Angeles, with Prof. Ali Khademhosseini. Research included organ-on-a-chip systems, cancer-vaccine screening and glioblastoma drug resistance."
-        },
-        {
-          "label": "Postdoc",
-          "text": "Duke University School of Medicine, with Prof. Shyni Varghese. Research included brain ageing and vascularised tumour organoid models."
-        },
-        {
-          "label": "Current",
-          "text": "Assistant Professor Grade-I in Chemical Engineering at IIT Kharagpur and Principal Investigator of the MMBS Laboratory."
-        }
+      "role": "Assistant Professor (Grade-I), Department of Chemical Engineering, IIT Kharagpur · Principal Investigator",
+      "bio": "Dr. Surjendu Maity works across microfluidics, organ-on-a-chip engineering, biomaterials and biosensing. He completed his PhD in Nanotechnology at IIT Guwahati in 2021 and held postdoctoral appointments at the Terasaki Institute for Biomedical Innovation and Duke University. His research focuses on human-relevant models for disease investigation, drug evaluation and point-of-care diagnostics.",
+      "biography": [
+        "Dr. Surjendu Maity is an interdisciplinary researcher working at the interface of microfluidics, organ-on-a-chip technologies, biomaterials, biosensors and translational biomedical engineering. His research focuses on developing human-relevant microphysiological systems for disease modelling, drug screening, precision medicine and point-of-care diagnostics. He obtained his PhD in Nanotechnology from the Indian Institute of Technology Guwahati and completed postdoctoral training at the Terasaki Institute for Biomedical Innovation, Los Angeles, and Duke University School of Medicine. He is Assistant Professor (Grade-I) in the Department of Chemical Engineering at the Indian Institute of Technology Kharagpur.",
+        "Dr. Maity has contributed to the development of a glioblastoma microphysiological system, vascularised tumour-on-a-chip, blood–brain barrier-on-a-chip, lymph node-on-a-chip and neurovascular unit-on-a-chip platforms. His work combines microfluidics, biomaterials, computational modelling and biosensing to study cancer progression, immunotherapy response, neurodegeneration, ageing and vascular dysfunction. He has authored over 30 peer-reviewed publications, several book chapters and patents in biomedical devices and point-of-care diagnostics, in journals including Acta Biomaterialia, Lab on a Chip, Small, Advanced Drug Delivery Reviews and Biofabrication. His work has been featured by Nature India, EurekAlert! and Medical Xpress. He is a life member of the Sustainable Biomanufacturers and Research Society (SBRS).",
+        "His research vision is to develop next-generation organ-on-a-chip and lab-on-a-chip platforms that integrate artificial intelligence, machine learning and advanced sensing, to accelerate drug discovery, enable personalised medicine and support translational healthcare."
       ],
-      "additionalLinks": [
+      "interests": [
+        "Microfluidics",
+        "Microscale transport",
+        "Organ-on-a-chip",
+        "Lab-on-a-chip",
+        "3D printing",
+        "Biomaterials",
+        "Biosensors",
+        "Computational modelling",
+        "AI/ML-enabled biomedical engineering"
+      ],
+      "office": "Department of Chemical Engineering, IIT Kharagpur",
+      "links": [
         {
           "label": "IIT Kharagpur profile",
-          "url": "https://www.iitkgp.ac.in/department/CH/faculty/ch-surjendu"
+          "url": "https://www.iitkgp.ac.in/department/CH/faculty/surjendu"
+        },
+        {
+          "label": "Google Scholar",
+          "url": "https://scholar.google.com/citations?user=7THJlUsAAAAJ&hl=en"
+        },
+        {
+          "label": "ORCID",
+          "url": "https://orcid.org/0000-0003-0190-248X"
+        },
+        {
+          "label": "ResearchGate",
+          "url": "https://www.researchgate.net/profile/Surjendu-Maity"
+        },
+        {
+          "label": "LinkedIn",
+          "url": "https://www.linkedin.com/in/surjendu-maity-45306259"
+        }
+      ],
+      "timeline": [
+        {
+          "label": "2026–present",
+          "text": "Assistant Professor (Grade-I), Department of Chemical Engineering, IIT Kharagpur (from 26 March 2026), and Principal Investigator of the MMBS Laboratory."
+        },
+        {
+          "label": "2024–2026",
+          "text": "Postdoctoral Associate, Duke University School of Medicine, with Prof. Shyni Varghese. Research included brain ageing and vascularised tumour organoid models."
+        },
+        {
+          "label": "2021–2023",
+          "text": "Postdoctoral Researcher, Terasaki Institute for Biomedical Innovation, Los Angeles, with Prof. Ali Khademhosseini. Research included organ-on-a-chip systems, cancer-vaccine screening and glioblastoma drug resistance."
+        },
+        {
+          "label": "PhD · 2021",
+          "text": "Nanotechnology, IIT Guwahati. Thesis: Transport, Sensing, and Delivery of Nanoscale Objects in Microfluidic Reactors; supervised by Prof. Dipankar Bandyopadhyay."
+        },
+        {
+          "label": "M.Tech · 2016",
+          "text": "Chemical Engineering, IIT Guwahati."
+        },
+        {
+          "label": "B.Tech · 2014",
+          "text": "Chemical Engineering, West Bengal University of Technology (WBUT)."
+        }
+      ],
+      "awards": [
+        {
+          "label": "2021",
+          "text": "Gandhian Young Technological Innovation (GYTI) Appreciation Award, SRISTI."
+        },
+        {
+          "label": "2016–2021",
+          "text": "PhD Fellowship, MHRD, Government of India."
+        },
+        {
+          "label": "2014–2016",
+          "text": "M.Tech Fellowship, MHRD, Government of India."
+        },
+        {
+          "label": "Membership",
+          "text": "Life member, Sustainable Biomanufacturers and Research Society (SBRS)."
         }
       ]
     }
@@ -132,13 +233,14 @@
   "publicationsByDoi": {
     "https://doi.org/10.1039/D5LC00533G": {
       "venue": "Lab on a Chip, 26(1), 220–235",
-      "summary": "An experimental model of age-dependent immune responses to cancer vaccines, tested using mouse immune cells and cancer cells."
+      "summary": "A lymph node-on-a-chip that models how ageing weakens immune responses to cancer vaccines. Immune cells from older mice presented antigen less effectively, activated fewer T cells and killed fewer cancer cells, differences not seen in conventional 2D cultures."
     },
     "https://doi.org/10.1002/smll.202405511": {
-      "venue": "Small, 21(1), e2405511 · Review",
-      "summary": "A review of glioblastoma-on-a-chip models for drug screening, including the limitations of existing systems and questions for future development."
+      "venue": "Small, 21(1), e2405511",
+      "summary": "A review of glioblastoma-on-a-chip models for drug screening, their current limitations and future directions."
     },
     "https://doi.org/10.1088/1758-5090/adfbc3": {
+      "venue": "Biofabrication, 17(4), 045017",
       "summary": "A vascularised liver tumour model for comparing how embolic agents affect cancer cells, blood-vessel networks and cytokine responses in the laboratory."
     }
   },
@@ -156,6 +258,6 @@
       "description": "Enquiries from researchers interested in biomedical chip systems are welcome."
     }
   },
-  "publicationNote": "Selected publications by Dr. Surjendu Maity and collaborators. Visit his Google Scholar profile for the broader publication record.",
+  "publicationNote": "Publications by Dr. Surjendu Maity and collaborators, including work completed before the MMBS Laboratory was established in 2026 at the Terasaki Institute, Duke University and IIT Guwahati.",
   "newsEmptyMessage": "No announcements have been posted yet. Explore our research highlights and opportunities below."
 }

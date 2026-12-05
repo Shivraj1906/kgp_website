@@ -1,8 +1,12 @@
 # MMBS Laboratory website
 
-A responsive six-page static website for the Microfluidics, Materials, Bio-interfaces & Sensing Laboratory, Department of Chemical Engineering, IIT Kharagpur. Lab information was imported from https://mmbslab.netlify.app/. No dependencies or build step are required.
+A responsive eight-page static website (About, Research, People, Publications, News, Gallery, Facilities, Contact) for the Microfluidics, Materials, Biointerfaces & Sensing (MMBS) Laboratory, Department of Chemical Engineering, IIT Kharagpur. Lab information was imported from https://mmbslab.netlify.app/. No dependencies or build step are required.
 
-## Source import
+## Content form (December 2026)
+
+`data/content.json` was rebuilt from the lab's completed content form (`MMBS_Lab_Website_Completed_Form.html`, 3 December 2026). The form now supersedes the original netlify import. It added the four research themes, current, funded and earlier projects (top-level `projects`, with `category` `current`, `funded` or `earlier`), the PI's biography, appointments, awards and links, member projects and supervisors, associated researchers (`associates`), 35 publications with DOIs checked against Crossref (`type`: Journal article, Review, Preprint, Book chapter), `patents`, dated `news`, `gallery` albums and the `facilities` overview. Gallery photos go in `gallery.albums[].items` as `{src, alt, caption, credit}`; equipment goes in `facilities.items` as `{name, category, ownership, description, url}`. **Do not run `scripts/import_lab.py`**: it re-imports the old netlify site and would discard this content. `scripts/refine_content.py` remains safe and idempotent.
+
+## Source import (historical)
 
 `data/content.json` preserves the original core schema and adds optional fields for the source content. It includes ten research areas, three flagship projects, three selected papers, the principal investigator's biography and four career entries, four groups with open positions, four joining opportunities, profile links, email and address. Descriptive prose is condensed; publication metadata and lab facts are retained.
 
@@ -102,12 +106,12 @@ Scroll entrances use IntersectionObserver and the Web Animations API after conte
 
 Run `node --check assets/site.js` and `node scripts/verify_site.cjs` for content, links, navigation state and motion-fallback checks. These checks do not replace visual review: inspect all six pages at desktop and mobile widths, keyboard focus, reduced motion and print layout in a connected browser before release.
 
-## Scientific media
+## Media policy
 
-The generated research illustrations have been replaced by third-party experimental imagery: Walsh et al. (2017), *Microfluidics with fluid walls*, CC BY 4.0, and a NIAID colorized T-cell scanning electron micrograph, CC BY 2.0. Source links, creators, licenses, precise movie numbers and transformations are recorded in `data/media.json`. Visible captions provide attribution and distinguish this reference material from MMBS experimental results. The hero uses HEK-293 cell footage. The glioblastoma research card uses an HPS-stained histology micrograph by Nephron, distributed under CC BY-SA 3.0 with attribution.
+The site uses only media produced by the MMBS Laboratory: the lab logo, the PI portrait and member portraits. Add lab photos to `assets/images/` and reference them from `data/content.json`. Do not use stock footage or third-party reference images, even if they are openly licensed. The home-page hero is pure CSS and text, and the site has no video.
 
-The hero video is a locally hosted H.264 MP4 (~3 MB). `assets/hero-video.js` progressively enhances its poster with muted playback, play/pause, reduced-motion and data-saving defaults, and offscreen/tab suspension. Autoplay rejection leaves a manual play button; a media error restores the poster. No tracking embeds or external media requests are required. Photo metadata is stored in both `data/content.json` and `data/editorial.json`, so content refreshes preserve the selected media. The original imported MMBS logo and PI portrait are unchanged.
+The one exception is four figures, reproduced under CC BY, from Dr. Maity's own open-access papers. Their files are under `assets/images/publications/` and their records are in `data/media.json`. These figures appear on the publications page and on the vascularised-tissue research card. Remove them if only MMBS-produced figures should appear.
 
-Run `node scripts/verify_media.cjs` for attribution, media-file and playback-state checks. Frames were inspected and the video decoded locally; browser playback and layout still need a connected-browser review.
+Run `node scripts/verify_media.cjs` to enforce this policy. It fails on any image or video in `assets/` or `data/content.json` that is not lab-owned or a registered, credited publication figure.
 
 Content JSON is fetched without browser caching to prevent older project-image paths from appearing alongside new rendering code. Research image paths and credits are also persisted in the editorial overrides.

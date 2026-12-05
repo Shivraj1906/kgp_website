@@ -16,9 +16,11 @@
   },
   {
     "name": "Sovan Chakraborty",
-    "role": "PhD researcher",
-    "group": "PhD researchers",
-    "bio": "Organ-on-a-chip",
+    "role": "PhD scholar",
+    "group": "PhD scholars",
+    "project": "Endometrium-on-a-chip",
+    "supervisors": "Prof. Koel Chaudhury and Dr. Surjendu Maity",
+    "bio": "Sovan works on endometrium-on-a-chip models for women’s health, with a focus on disease modelling and therapeutic evaluation.",
     "image": "assets/images/people/sovan-chakraborty.jpg",
     "email": "sovan.chakraborty.bio@gmail.com",
     "links": [
@@ -35,9 +37,11 @@
   },
   {
     "name": "Shaik Karishma",
-    "role": "PhD researcher",
-    "group": "PhD researchers",
-    "bio": "Organ-on-a-chip",
+    "role": "PhD scholar",
+    "group": "PhD scholars",
+    "project": "Breast cancer-on-a-chip",
+    "supervisors": "Dr. Surjendu Maity and Prof. Suman Chakraborty",
+    "bio": "Karishma develops breast cancer-on-a-chip models for cancer modelling and therapeutic evaluation.",
     "image": "assets/images/people/shaik-karishma.jpg",
     "email": "karishmaed24@gmail.com",
     "links": [
@@ -54,9 +58,11 @@
   },
   {
     "name": "Adit Kumar Paul",
-    "role": "PhD researcher",
-    "group": "PhD researchers",
-    "bio": "Lung cancer",
+    "role": "PhD scholar",
+    "group": "PhD scholars",
+    "project": "Lung cancer-on-a-chip",
+    "supervisors": "Dr. Surjendu Maity",
+    "bio": "Adit develops lung cancer microphysiological systems.",
     "image": "assets/images/people/adit-kumar-paul.jpg",
     "email": "amiaditbolchi1@gmail.com",
     "links": [
@@ -73,9 +79,11 @@
   },
   {
     "name": "Akshatha",
-    "role": "PhD researcher",
-    "group": "PhD researchers",
-    "bio": "3D bioprinting and organoid development",
+    "role": "PhD scholar",
+    "group": "PhD scholars",
+    "project": "Engineering Organ-Specific Granular Hydrogels for 3D Bioprinting",
+    "supervisors": "Dr. Surjendu Maity",
+    "bio": "Akshatha engineers organ-specific granular hydrogels for 3D bioprinting and biofabrication.",
     "image": "assets/images/people/akshatha.jpg",
     "email": "akshathabhandari165@gmail.com",
     "links": [
@@ -88,6 +96,16 @@
         "url": "https://acrobat.adobe.com/id/urn:aaid:sc:AP:334309bb-5906-4973-9b66-cf088bda6ed7"
       }
     ],
+    "source": "member-form"
+  },
+  {
+    "name": "Parthiba Saha",
+    "role": "PhD scholar",
+    "group": "PhD scholars",
+    "project": "Gut-on-a-chip",
+    "supervisors": "Prof. Rabibrata Mukherjee and Dr. Surjendu Maity",
+    "bio": "Parthiba works on biomedical devices, with doctoral research on gut-on-a-chip models.",
+    "links": [],
     "source": "member-form"
   },
   {

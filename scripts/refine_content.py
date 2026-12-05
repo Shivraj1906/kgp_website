@@ -10,7 +10,7 @@ def apply_editorial(data):
     data['lab'].update(editorial['lab'])
     for items, key, section in [
         (data['research'], 'title', 'researchByTitle'),
-        ([project for area in data['research'] for project in area['projects']], 'title', 'projectsByTitle'),
+        (data.get('projects', []), 'title', 'projectsByTitle'),
         (data['people'], 'name', 'peopleByName'),
         (data['publications'], 'paperUrl', 'publicationsByDoi'),
         (data['opportunities'], 'title', 'opportunitiesByTitle'),
