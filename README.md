@@ -115,3 +115,22 @@ The one exception is four figures, reproduced under CC BY, from Dr. Maity's own 
 Run `node scripts/verify_media.cjs` to enforce this policy. It fails on any image or video in `assets/` or `data/content.json` that is not lab-owned or a registered, credited publication figure.
 
 Content JSON is fetched without browser caching to prevent older project-image paths from appearing alongside new rendering code. Research image paths and credits are also persisted in the editorial overrides.
+
+## Posting an open position
+
+Open positions are listed on the **Join us** page (`join.html`), which is linked from the main menu. To advertise a position, add an entry to `openings` in `data/content.json`:
+
+```json
+"openings": [
+  {
+    "title": "PhD position in organ-on-a-chip engineering",
+    "level": "PhD",
+    "deadline": "2027-01-31",
+    "description": "One or two sentences on the project and the background you are looking for.",
+    "url": "https://link-to-the-full-advert",
+    "linkLabel": "Details and how to apply ↗"
+  }
+]
+```
+
+Only `title` is required. When the list is empty, the page says there are no advertised openings and that enquiries are welcome. It also links to the most recent news item whose category starts with "Recruitment". Remove an entry once its call closes, and add a news item that records the closing.

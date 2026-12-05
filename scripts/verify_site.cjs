@@ -36,7 +36,7 @@ for (const asset of source.assets) {
 }
 const rendered = {};
 const escapeHtml = value => String(value).replace(/[&<>"']/g, char => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char]));
-const pageNames = ['index', 'research', 'people', 'publications', 'news', 'gallery', 'facilities', 'contact'];
+const pageNames = ['index', 'research', 'people', 'publications', 'news', 'gallery', 'facilities', 'contact', 'join'];
 for (const page of pageNames) {
   const elements = new Map();
   const element = selector => {
@@ -112,9 +112,13 @@ for (const paper of data.publications) {
 assert.equal((rendered.people.match(/<li><strong>/g) || []).length, data.people[0].timeline.length + data.people[0].awards.length);
 for (const item of data.news) assert.ok(rendered.news.includes(escapeHtml(item.title)), 'News: ' + item.title);
 assert.ok(rendered.contact.includes('mailto:surjendu@che.iitkgp.ac.in'));
-assert.ok(rendered.contact.includes('id="opportunities"'));
+assert.ok(rendered.join.includes('id="opportunities"') && rendered.join.includes('id="openings"') && rendered.join.includes('id="apply"'), 'Join us: openings, roles and how to apply');
+assert.ok(rendered.join.includes('mailto:surjendu@che.iitkgp.ac.in'), 'Join us: email to apply');
+assert.ok((data.openings || []).length ? data.openings.every(item => rendered.join.includes(escapeHtml(item.title))) : rendered.join.includes('no advertised openings'), 'Join us: opening status');
+for (const page of ['index', 'people', 'news', 'contact']) assert.ok(rendered[page].includes('join.html'), page + ': links to Join us');
+assert.ok(!Object.values(rendered).some(html => html.includes('#opportunities"')), 'no stale contact#opportunities links');
 assert.ok(rendered.research.includes('id="projects"'));
-console.log('PASS content counts, PNG assets, research themes and projects, biography, publications and patents, news, gallery, facilities, contact details and mobile menu interaction');
+console.log('PASS content counts, PNG assets, research themes and projects, biography, publications and patents, news, gallery, facilities, contact details, Join us page and mobile menu interaction');
 
 // Page headers may differ only in their active navigation marker.
 for (const member of members) {
