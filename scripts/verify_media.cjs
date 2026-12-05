@@ -6,7 +6,9 @@ const path = require('node:path');
 const root = path.resolve(__dirname, '..');
 const manifest = JSON.parse(fs.readFileSync(path.join(root, 'data/media.json'), 'utf8'));
 const data = JSON.parse(fs.readFileSync(path.join(root, 'data/content.json'), 'utf8'));
-const labOwned = file => file === 'assets/images/mmbs-logo.png' || file === 'assets/images/DR-Surjendu.png' || file.startsWith('assets/images/people/');
+const labOwned = file => file === 'assets/images/mmbs-logo.png' || file === 'assets/images/DR-Surjendu.png' || /^assets\/images\/(people|gallery|lab)\//.test(file);
+// Keys starting with '//' are editor comments with example paths; leave them out of the media scan.
+const withoutComments = value => Array.isArray(value) ? value.map(withoutComments) : value && typeof value === 'object' ? Object.fromEntries(Object.entries(value).filter(([key]) => !key.startsWith('//')).map(([key, item]) => [key, withoutComments(item)])) : value;
 const registered = new Set(manifest.assets.flatMap(asset => asset.files));
 for (const asset of manifest.assets) {
   assert.match(asset.source, /^https:\/\/doi\.org\//, 'publication figures cite their paper');
@@ -23,7 +25,7 @@ for (const file of walk('assets').filter(file => /\.(jpe?g|png|gif|webp|svg|mp4|
   assert.ok(labOwned(file) || registered.has(file), `${file}: not lab-produced and not a registered publication figure`);
 }
 // Every image referenced by the content obeys the same rule; no video anywhere.
-const referenced = JSON.stringify(data).match(/assets\/[^"]+\.(?:jpe?g|png|gif|webp|svg|mp4|webm|mov|ogv)/gi) || [];
+const referenced = JSON.stringify(withoutComments(data)).match(/assets\/[^"]+\.(?:jpe?g|png|gif|webp|svg|mp4|webm|mov|ogv)/gi) || [];
 for (const file of referenced) assert.ok(labOwned(file) || registered.has(file), `${file}: disallowed media in content`);
 assert.ok(!referenced.some(file => /\.(mp4|webm|mov|ogv)$/i.test(file)), 'no video');
 for (const project of data.projects.filter(item => item.illustration)) {

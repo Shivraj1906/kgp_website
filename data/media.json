@@ -1,4 +1,25 @@
 {
+  "// READ ME FIRST": {
+    "what this file is": "The register of figures from Dr. Maity's own open-access papers that the site reuses, with their source and licence. It is not read by the website. The automatic check (node scripts/verify_media.cjs) uses it to confirm that every reused figure is credited and licensed.",
+    "media policy": "The site shows only media produced by the MMBS Laboratory (logo, portraits, lab and gallery photos) plus the figures registered here. Do not add stock photos or images from other websites. Lab photos do not need to be registered here.",
+    "json rules": [
+      "Every key starting with // (like this one) is a comment. The website ignores it, so edit or delete it freely.",
+      "Text goes inside straight double quotes. Inside text, use typographic quotes (’ “ ”) or write \\\" for a straight double quote.",
+      "Separate items with commas. Do not put a comma after the LAST item in a list [...] or object {...}.",
+      "Numbers (such as a year) and true/false are written without quotes: \"year\": 2026, \"featured\": true.",
+      "To start a new line inside text, type \\n (only the address uses this).",
+      "Optional fields can simply be left out. You do not need to write them as empty text.",
+      "Before uploading, check the file at https://jsonlint.com or in VS Code (a red underline marks a mistake). With even one syntax error, every page shows 'Content could not be loaded'."
+    ]
+  },
+  "// assets fields": {
+    "files": "List of image files covered by this entry, under assets/images/publications/.",
+    "title": "Which figure of which paper.",
+    "authors": "Paper authors (must include Maity).",
+    "source": "DOI link of the paper (https://doi.org/...).",
+    "license / licenseUrl": "The licence that allows reuse, e.g. \"CC BY 4.0\" and its creativecommons.org link.",
+    "changes": "What was done to the image (resized, cropped, ...)."
+  },
   "retrieved": "2026-12-05",
   "note": "The website shows only lab-produced media (logo and portraits) plus figures from Dr. Maity's own open-access papers, reproduced under CC BY 4.0. No stock or third-party reference imagery is used.",
   "assets": [

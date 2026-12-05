@@ -1,4 +1,24 @@
 {
+  "// READ ME FIRST": {
+    "what this file is": "An audit log of how the site's facts were checked: which sources were consulted and which editorial decisions were made. It is not read by the website or the scripts.",
+    "how to use it": "Optional. When you add or correct an important fact (a date, a title, a funding detail), you can add an entry to 'checks' so others know where it came from.",
+    "json rules": [
+      "Every key starting with // (like this one) is a comment. The website ignores it, so edit or delete it freely.",
+      "Text goes inside straight double quotes. Inside text, use typographic quotes (’ “ ”) or write \\\" for a straight double quote.",
+      "Separate items with commas. Do not put a comma after the LAST item in a list [...] or object {...}.",
+      "Numbers (such as a year) and true/false are written without quotes: \"year\": 2026, \"featured\": true.",
+      "To start a new line inside text, type \\n (only the address uses this).",
+      "Optional fields can simply be left out. You do not need to write them as empty text.",
+      "Before uploading, check the file at https://jsonlint.com or in VS Code (a red underline marks a mistake). With even one syntax error, every page shows 'Content could not be loaded'."
+    ]
+  },
+  "// checks fields": {
+    "fields": "Which content fields the check covers, e.g. [\"publications.PUB-036\"].",
+    "sources": "Links consulted.",
+    "status": "Outcome, e.g. \"Verified\", \"Reported by the lab\", \"Corrected\".",
+    "note": "What was checked or changed, and why."
+  },
+  "// editorialDecisions": "Plain sentences recording wording decisions.",
   "reviewedOn": "2026-12-05",
   "scope": "Editorial additions and corrections to the imported MMBS lab content. Publication abstracts and metadata were consulted; no clinical efficacy claims were added.",
   "checks": [

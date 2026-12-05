@@ -134,3 +134,9 @@ Open positions are listed on the **Join us** page (`join.html`), which is linked
 ```
 
 Only `title` is required. When the list is empty, the page says there are no advertised openings and that enquiries are welcome. It also links to the most recent news item whose category starts with "Recruitment". Remove an entry once its call closes, and add a news item that records the closing.
+
+## Editing content
+
+Every file in `data/` documents itself. Keys that start with `//` are comments, and the website ignores them. Each comment explains the section below it, lists every field, and gives an example entry you can copy. Start with `"// READ ME FIRST"` at the top of `data/content.json`.
+
+The website reads only `data/content.json`. If you add or change a lab member, make the same change in `data/members.json`. If you change a text that is also listed in `data/editorial.json`, change it there too. Otherwise, running `scripts/refine_content.py` later will undo the edit.

@@ -31,6 +31,8 @@ def apply_editorial(data):
         data[key] = editorial[key]
     # Keep submitted member profiles across upstream refreshes and repeat runs.
     members = json.loads((ROOT / 'data' / 'members.json').read_text(encoding='utf-8'))
+    if isinstance(members, dict):  # members.json wraps the list with '//' comment keys
+        members = members['members']
     member_names = {person['name'].casefold() for person in members}
     data['people'] = [person for person in data['people']
                       if person.get('source') != 'member-form'

@@ -18,7 +18,8 @@ for (const paper of data.publications) {
   assert.ok(paper.type && paper.venue && Number.isInteger(paper.year) && paper.authors.includes('Surjendu Maity'), paper.title + ': metadata');
 }
 assert.ok(data.patents.length > 0);
-const members = JSON.parse(fs.readFileSync(path.join(root, 'data/members.json'), 'utf8'));
+const membersFile = JSON.parse(fs.readFileSync(path.join(root, 'data/members.json'), 'utf8'));
+const members = Array.isArray(membersFile) ? membersFile : membersFile.members;
 assert.equal(data.people.length, source.counts.namedPeople + members.length);
 assert.deepEqual(data.people.filter(person => person.source === 'member-form'), members);
 assert.equal(new Set(data.people.map(person => person.name.toLowerCase())).size, data.people.length);

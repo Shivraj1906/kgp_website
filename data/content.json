@@ -1,4 +1,69 @@
 {
+  "// READ ME FIRST": {
+    "what this file is": "All text, lists and links on the MMBS website come from this one file. The page layout is in assets/site.js and assets/styles.css; you should not need to touch those to update content.",
+    "how to publish a change": [
+      "1. Edit this file and save it.",
+      "2. Check it is valid JSON (see 'json rules' below).",
+      "3. Upload or commit it to the GitHub repository. GitHub Pages republishes the site within a few minutes.",
+      "4. Reload the page. This file is never cached, so changes appear on the next reload."
+    ],
+    "json rules": [
+      "Every key starting with // (like this one) is a comment. The website ignores it, so edit or delete it freely.",
+      "Text goes inside straight double quotes. Inside text, use typographic quotes (’ “ ”) or write \\\" for a straight double quote.",
+      "Separate items with commas. Do not put a comma after the LAST item in a list [...] or object {...}.",
+      "Numbers (such as a year) and true/false are written without quotes: \"year\": 2026, \"featured\": true.",
+      "To start a new line inside text, type \\n (only the address uses this).",
+      "Optional fields can simply be left out. You do not need to write them as empty text.",
+      "Before uploading, check the file at https://jsonlint.com or in VS Code (a red underline marks a mistake). With even one syntax error, every page shows 'Content could not be loaded'."
+    ],
+    "order": "Items appear on the site in the order they are listed here. Exceptions: news is sorted by date (newest first), and publications are grouped by year (newest year first). Within a year they keep the order of this file, so put the newest paper first.",
+    "dates": "Write dates as YYYY-MM-DD (e.g. 2026-08-12); the site shows them as '12 August 2026'. A plain year such as \"2026\" is shown as typed.",
+    "images": [
+      "Only use photos and images produced by the MMBS Laboratory (lab policy). No stock photos, and no images copied from other websites or journals.",
+      "Put image files in assets/images/ (portraits in assets/images/people/, gallery photos in assets/images/gallery/, other lab photos in assets/images/lab/) and refer to them with a relative path such as assets/images/people/jane-doe.jpg.",
+      "File names are case-sensitive on the live site: Jane.JPG and jane.jpg are different files. Use lower case, hyphens and no spaces.",
+      "Use JPEG for photos and keep each file under about 500 KB (around 1400 px on the long side is plenty)."
+    ],
+    "other data files": [
+      "The website reads ONLY this file. The other files in data/ are used by the maintenance script scripts/refine_content.py and by the automatic checks in scripts/.",
+      "IMPORTANT: if a developer runs scripts/refine_content.py, it copies text from data/editorial.json and data/members.json INTO this file and overwrites the matching entries here. So when you edit a lab member, also make the same edit in data/members.json. When you edit a field listed in data/editorial.json, also edit it there. Otherwise a later run of the script will undo your change.",
+      "Never run scripts/import_lab.py. It re-imports the old website and would replace this content."
+    ],
+    "header and menu": "The lab name, tagline and menu at the top of each page are written directly in each .html file (index.html, research.html, ...), not in this file."
+  },
+  "// lab": {
+    "what it is": "General information about the laboratory, used on many pages.",
+    "fields": {
+      "name": "Short lab name (\"MMBS Laboratory\"). Used in browser tab titles and page breadcrumbs.",
+      "fullName": "Full lab name. Shown in the footer and above the welcome heading on the home page. (Also in editorial.json.)",
+      "tagline": "Short line shown in the footer.",
+      "institution": "Department and institute, shown in the footer and on the Contact page.",
+      "established": "Year the lab was founded, shown on the home page.",
+      "intro": "One- or two-sentence description of the lab. Shown in the home-page banner, on the Research page and in search-engine results. (Also in editorial.json.)",
+      "welcome": "The large opening sentence of the welcome section on the home page. (Also in editorial.json.)",
+      "about": "List of paragraphs about the lab. The home page shows the first two. (Also in editorial.json.)",
+      "aboutSource": "Internal note on where the 'about' text came from. Not shown on the site.",
+      "mission": "Mission and vision paragraph on the home page. (Also in editorial.json.)",
+      "questions": "List of short research questions shown under 'Questions we ask' on the home page. (Also in editorial.json.)",
+      "computation": "Introductory sentence for the 'Across disciplines' list on the Research page. (Also in editorial.json.)",
+      "email": "The lab's contact email. Every email link and 'Email your CV' button uses it.",
+      "address": "Postal address on the Contact page. Separate lines with \\n.",
+      "joining": "Paragraph inviting people to join. Shown at the bottom of the home page, on the People page and on the Join us page. (Also in editorial.json.)",
+      "collaboration": "Paragraph about collaborations, shown on the Contact page. (Also in editorial.json.)",
+      "admissionsUrl": "Link to IIT Kharagpur's PhD admissions page, used on the Join us page.",
+      "notice": "Optional announcement shown in a strip at the top of every page (e.g. \"Applications for PhD positions close on 31 January\"). Leave as \"\" to hide it.",
+      "image": "The lab emblem shown in the welcome section of the home page.",
+      "imageAlt": "Description of that image for screen readers.",
+      "quote / quoteAttribution": "Not currently shown on the site. Leave empty.",
+      "links": "List of {\"label\", \"url\"} links shown on the Contact page. Links whose label contains 'LinkedIn' or 'Faculty' also appear in the footer.",
+      "publicationLinks": "List of {\"label\", \"url\"} profile links (Google Scholar, ORCID, ResearchGate) shown at the top of the Publications page.",
+      "pillars": "The four research themes. Each has 'title' and 'summary' (both shown in the home-page banner) and 'overview' (the longer paragraph on the Research page). Keep exactly four. (Also in editorial.json.)"
+    },
+    "example link": {
+      "label": "MMBS Lab on LinkedIn",
+      "url": "https://www.linkedin.com/company/mmbs-lab/"
+    }
+  },
   "lab": {
     "name": "MMBS Laboratory",
     "fullName": "Microfluidics, Materials, Biointerfaces & Sensing (MMBS) Laboratory",
@@ -81,6 +146,20 @@
     "aboutSource": "https://www.iitkgp.ac.in/department/CH/faculty/ch-surjendu",
     "computation": "Experimental studies are complemented by multiscale computational modelling, multiphysics simulations and AI/ML-based approaches for analysing transport phenomena, cellular behaviour, tissue mechanics, biomedical signals and complex biological data."
   },
+  "// research": {
+    "what it is": "The research areas listed under 'Across disciplines' on the Research page.",
+    "fields": {
+      "title": "Name of the research area.",
+      "summary": "One or two sentences describing it. (The summaries are also in editorial.json under researchByTitle.)",
+      "pillar": "Which of the four themes it belongs to, shown as a small label above the title."
+    },
+    "note for developers": "The automatic check expects the number of research areas to match counts.researchAreas in data/source.json. Update that number if you add or remove an area.",
+    "example": {
+      "title": "Biosensors & Bioelectronics",
+      "summary": "Sensors that detect biomarkers for diagnostics and monitoring.",
+      "pillar": "Sensing"
+    }
+  },
   "research": [
     {
       "title": "Organ-on-a-Chip & Microphysiological Systems",
@@ -133,6 +212,38 @@
       "pillar": "Sensing"
     }
   ],
+  "// projects": {
+    "what it is": "Research projects shown on the Research page; the ones marked featured also appear on the home and News pages.",
+    "fields": {
+      "title": "Project name.",
+      "category": "Where it appears. Must be exactly one of: \"current\" (Current projects), \"funded\" (Sponsored projects) or \"earlier\" (Earlier research by the PI, shown as large text features).",
+      "featured": "true to also show it in 'Research in focus' on the home and News pages. About four featured projects looks best. Leave out (or false) otherwise.",
+      "themes": "List of theme names shown above the title, e.g. [\"Microfluidics\", \"Bio-interfaces\"].",
+      "status": "Short line under the title, e.g. \"Doctoral research · 2026\" or \"Completed · Principal investigator\".",
+      "description": "One to three sentences about the project.",
+      "fullTitle": "Optional. The official full project title, if different from the short title (shown in small italics).",
+      "lead": "Optional. Person leading the project (shown in the Lead row).",
+      "supervisors": "Optional. Supervisors (Supervision row).",
+      "collaborators": "Optional. Collaborators (Collaborators row).",
+      "url / linkLabel": "Optional link at the bottom of the card and its text (default text: 'Read more').",
+      "press": "Optional, 'earlier' projects only. List of {\"label\", \"url\"} news coverage, shown as 'In the news'.",
+      "illustration and image... fields": "Optional, 'earlier' projects only: a figure with its credits (imageAlt, imageCaption, imageCredit, imageSource, imageLicense, imageLicenseUrl, imageFit, imageNote). Lab-produced images only. Any figure from a paper must also be registered in data/media.json.",
+      "sourceTitle": "Internal key used by the maintenance script. Do not change it."
+    },
+    "example": {
+      "title": "Kidney-on-a-chip",
+      "category": "current",
+      "featured": false,
+      "themes": [
+        "Microfluidics",
+        "Bio-interfaces"
+      ],
+      "status": "Doctoral research · 2027",
+      "lead": "Jane Doe",
+      "supervisors": "Dr. Surjendu Maity",
+      "description": "Doctoral research developing a kidney-on-a-chip model for studying drug toxicity."
+    }
+  },
   "projects": [
     {
       "title": "First organ-on-a-chip prototype",
@@ -305,6 +416,47 @@
       "imageNote": "Figure from a review co-authored by Dr. Maity; resized, not cropped."
     }
   ],
+  "// people": {
+    "what it is": "Everyone on the People page. Each different 'group' value becomes a section (\"Principal Investigator\", \"Postdoctoral researchers\", \"PhD scholars\", ...). Sections appear in the order their first person appears in this list, so keep the PI first.",
+    "IMPORTANT": "Lab members (entries with \"source\": \"member-form\") are also stored in data/members.json. Add, edit or remove a member in BOTH files; otherwise the maintenance script will undo your change. Removing someone from the list removes them from the site. To keep a record of former members, ask your developer about an alumni section.",
+    "fields for lab members": {
+      "name": "Full name as it should appear.",
+      "role": "e.g. \"PhD scholar\", \"Postdoctoral fellow\", \"M.Tech student\".",
+      "group": "The section heading the person appears under. Use exactly the same spelling as existing members of that group.",
+      "project": "Optional. Their research project, shown under 'Research'.",
+      "supervisors": "Optional. Shown as 'Supervision: ...'.",
+      "bio": "One or two sentences about their work.",
+      "image": "Optional. Portrait photo, e.g. assets/images/people/jane-doe.jpg. Portrait orientation (about 3:4), at least 700 px wide, face near the top. Without a photo, the card shows their initials.",
+      "email": "Optional. Their email address.",
+      "links": "Optional. List of {\"label\", \"url\"} links, e.g. LinkedIn, Google Scholar, CV.",
+      "source": "Must be \"member-form\" for lab members. It gives the card layout and tells the maintenance script to keep the person in sync with members.json."
+    },
+    "extra fields used by the PI's profile": {
+      "biography": "List of paragraphs (used instead of 'bio').",
+      "interests": "List of research-interest tags.",
+      "timeline": "List of {\"label\", \"text\"} rows under 'Appointments and education', e.g. {\"label\": \"2021–2023\", \"text\": \"Postdoctoral Researcher, ...\"}.",
+      "awards": "List of {\"label\", \"text\"} rows under 'Awards, fellowships and memberships'.",
+      "office": "Office location.",
+      "note": "The PI's profile fields are also stored in data/editorial.json (peopleByName); edit both."
+    },
+    "example": {
+      "name": "Jane Doe",
+      "role": "PhD scholar",
+      "group": "PhD scholars",
+      "project": "Kidney-on-a-chip",
+      "supervisors": "Dr. Surjendu Maity",
+      "bio": "Jane develops kidney-on-a-chip models for studying drug toxicity.",
+      "image": "assets/images/people/jane-doe.jpg",
+      "email": "jane.doe@example.com",
+      "links": [
+        {
+          "label": "LinkedIn",
+          "url": "https://www.linkedin.com/in/jane-doe"
+        }
+      ],
+      "source": "member-form"
+    }
+  },
   "people": [
     {
       "name": "Dr. Surjendu Maity",
@@ -522,6 +674,21 @@
       "source": "member-form"
     }
   ],
+  "// associates": {
+    "what it is": "Researchers who co-supervise MMBS scholars or have contributed to the lab's work but are not lab members. Shown under 'Associated researchers' on the People page.",
+    "fields": {
+      "name": "Full name with title.",
+      "relationship": "How they are connected, e.g. \"Co-supervisor\".",
+      "detail": "One sentence: their position and institution, and what they co-supervise.",
+      "url": "Optional. Link to their profile page."
+    },
+    "example": {
+      "name": "Prof. A. Example",
+      "relationship": "Co-supervisor",
+      "detail": "Professor, School of Medical Science and Technology, IIT Kharagpur; co-supervises Jane Doe.",
+      "url": "https://www.iitkgp.ac.in/"
+    }
+  },
   "associates": [
     {
       "name": "Prof. Koel Chaudhury",
@@ -544,6 +711,14 @@
       "detail": "Acknowledged for contributions to the first MMBS organ-on-a-chip prototype."
     }
   ],
+  "// memberGroups": {
+    "what it is": "The boxes at the bottom of the People page ('A growing community'), one per type of position.",
+    "fields": {
+      "title": "Type of position.",
+      "status": "Short status line, e.g. \"Enquiries welcome\". Do not write 'Positions open' here; list real openings under 'openings' instead."
+    },
+    "note for developers": "The automatic check expects counts.openMemberGroups in data/source.json to match the number of boxes."
+  },
   "memberGroups": [
     {
       "title": "Postdoctoral Researchers",
@@ -562,6 +737,14 @@
       "status": "Enquiries welcome"
     }
   ],
+  "// opportunities": {
+    "what it is": "The cards under 'Who we are looking for' on the Join us page.",
+    "fields": {
+      "title": "Level, e.g. \"B.Tech\", \"PhD\".",
+      "description": "One or two sentences on what that level can do in the lab. (Also in editorial.json under opportunitiesByTitle.)"
+    },
+    "note for developers": "The automatic check expects counts.opportunities in data/source.json to match the number of cards."
+  },
   "opportunities": [
     {
       "title": "B.Tech",
@@ -580,6 +763,36 @@
       "description": "Enquiries from researchers interested in biomedical chip systems are welcome."
     }
   ],
+  "// publications": {
+    "what it is": "All papers on the Publications page, grouped by year (newest first). Within a year they keep the order of this list, so add new papers at the TOP of their year. The three newest also appear on the home page.",
+    "fields": {
+      "id": "Unique code, e.g. \"PUB-036\". Give a new paper the next unused number. If the paper has a figure, use the same code for the image file name.",
+      "type": "Must be exactly one of: \"Journal article\", \"Review\", \"Book chapter\", \"Preprint\". The filter buttons are built from these values, so a spelling variation creates an extra button.",
+      "title": "Paper title, exactly as published.",
+      "authors": "All authors, separated by commas. 'Surjendu Maity' is put in bold automatically.",
+      "venue": "Journal or book, with volume(issue) and pages, e.g. \"Lab on a Chip, 26(1), 220–235\".",
+      "year": "Publication year as a number, without quotes: 2026.",
+      "paperUrl": "Link to the paper, preferably its DOI: \"https://doi.org/10.xxxx/xxxxx\".",
+      "codeUrl": "Optional. Link to code or data (shown as 'Code ↗').",
+      "summary": "Optional. One or two plain-language sentences on what the paper found.",
+      "summarySource": "Internal note on where the summary came from. Not shown.",
+      "institution": "Optional. Where the work was done, shown as 'Research carried out at ...'. Leave out for MMBS/IIT Kharagpur work if you prefer.",
+      "press": "Optional. List of {\"label\", \"url\"} news coverage, shown as 'In the news'.",
+      "figure": "Optional. A figure from the paper: {kind, src, caption, alt, credit, license, licenseUrl, source}. Only use figures the lab is allowed to reuse (e.g. from its own CC BY open-access papers), save them as assets/images/publications/PUB-xxx.jpg, and register them in data/media.json (the automatic check requires it)."
+    },
+    "editorial.json": "Three papers have their venue and summary also stored in data/editorial.json (publicationsByDoi). If you edit one of them, edit it there too.",
+    "example": {
+      "id": "PUB-036",
+      "type": "Journal article",
+      "title": "Title of the new paper",
+      "authors": "Jane Doe, Surjendu Maity",
+      "venue": "Lab on a Chip, 27(3), 100–112",
+      "year": 2027,
+      "paperUrl": "https://doi.org/10.1039/XXXXXXX",
+      "summary": "One plain-language sentence on what the paper shows.",
+      "institution": "IIT Kharagpur"
+    }
+  },
   "publications": [
     {
       "id": "PUB-001",
@@ -1082,6 +1295,25 @@
       "summary": ""
     }
   ],
+  "// patents": {
+    "what it is": "Patents listed under 'Intellectual property' on the Publications page.",
+    "fields": {
+      "title": "Patent title.",
+      "inventors": "Inventors, separated by commas.",
+      "reference": "Application or patent number.",
+      "jurisdiction": "Country or office, e.g. \"India\", \"USA\".",
+      "year": "Year as a number.",
+      "status": "e.g. \"Filed\", \"Published\", \"Granted\"."
+    },
+    "example": {
+      "title": "Microfluidic device for ...",
+      "inventors": "Surjendu Maity, Jane Doe",
+      "reference": "IN 2027310XXXXX",
+      "jurisdiction": "India",
+      "year": 2027,
+      "status": "Filed"
+    }
+  },
   "patents": [
     {
       "title": "Compositions Comprising Mini Organoid, Organ-On-A-Chip and Methods of Making and Using Same",
@@ -1124,7 +1356,26 @@
       "status": "Granted"
     }
   ],
+  "// publicationNote": "Text shown under the title of the Publications page. (Also in editorial.json.)",
   "publicationNote": "Publications by Dr. Surjendu Maity and collaborators, including work completed before the MMBS Laboratory was established in 2026 at the Terasaki Institute, Duke University and IIT Guwahati.",
+  "// news": {
+    "what it is": "News items on the News page, automatically sorted newest first.",
+    "fields": {
+      "date": "YYYY-MM-DD, e.g. \"2026-08-12\". A year alone (\"2026\") also works, but then the item sorts as the start of that year.",
+      "category": "Short label shown next to the date, e.g. \"New member\", \"Research milestone\", \"Award\". For a hiring call, START the category with \"Recruitment\" (e.g. \"Recruitment · open\"): the Join us page shows the newest such item as the 'most recent call'. Change it to \"Recruitment · closed\" when the call closes.",
+      "title": "Headline.",
+      "text": "One to three sentences.",
+      "url": "Optional. Link to the source or full announcement (shown as 'Source ↗').",
+      "highlight": "Not currently used. Can be left out."
+    },
+    "example": {
+      "date": "2027-01-15",
+      "category": "Award",
+      "title": "Jane Doe wins best poster award",
+      "text": "Jane Doe received the best poster award at ... for her work on kidney-on-a-chip models.",
+      "url": "https://www.linkedin.com/company/mmbs-lab/"
+    }
+  },
   "news": [
     {
       "date": "2026",
@@ -1163,7 +1414,32 @@
       "url": "https://www.linkedin.com/company/mmbs-lab/"
     }
   ],
+  "// newsEmptyMessage": "Shown on the News page only if the news list is empty. (Also in editorial.json.)",
   "newsEmptyMessage": "No announcements have been posted yet. Explore our research highlights and opportunities below.",
+  "// gallery": {
+    "what it is": "The Gallery page: photo albums of research, people and lab life.",
+    "fields": {
+      "intro": "Text under the page title.",
+      "categories": "List of album categories. The category list appears on the page once two or more categories contain albums.",
+      "albums": "List of albums. Each album has: title; category (spelled exactly as in 'categories'); date; location; description; optional url and linkLabel; and items (the photos).",
+      "items": "List of photos in an album. Each photo: {\"src\": \"assets/images/gallery/...jpg\", \"alt\": \"what the photo shows, for screen readers\", \"caption\": \"short caption\", \"credit\": \"optional photographer\"}. Lab-produced photos only."
+    },
+    "example album": {
+      "title": "Lab opening",
+      "category": "Lab life",
+      "date": "2026",
+      "location": "IIT Kharagpur",
+      "description": "The opening of the MMBS Laboratory.",
+      "items": [
+        {
+          "src": "assets/images/gallery/lab-opening-1.jpg",
+          "alt": "Lab members cutting a ribbon at the laboratory entrance",
+          "caption": "Opening day",
+          "credit": "MMBS Laboratory"
+        }
+      ]
+    }
+  },
   "gallery": {
     "intro": "Photographs of our research, people and lab life. Albums are added as photographs are approved for public display.",
     "categories": [
@@ -1185,11 +1461,47 @@
       }
     ]
   },
+  "// facilities": {
+    "what it is": "The Facilities page.",
+    "fields": {
+      "intro": "Paragraph describing the lab's capabilities.",
+      "note": "Shown only while 'items' is empty (the 'list coming soon' message).",
+      "contact": "Text in the 'Work with us' section.",
+      "items": "List of instruments. Each: {\"name\", \"category\" (e.g. \"Microfabrication\"), \"ownership\" (e.g. \"MMBS Laboratory\" or \"Shared facility, Department of Chemical Engineering\"), \"description\", \"url\" (optional link to specifications)}."
+    },
+    "example item": {
+      "name": "Plasma cleaner",
+      "category": "Microfabrication",
+      "ownership": "MMBS Laboratory",
+      "description": "Bonds PDMS microfluidic devices to glass.",
+      "url": ""
+    }
+  },
   "facilities": {
     "intro": "Our work involves device design and microfabrication, 3D printing, and electrochemical and optical sensing, alongside cell and tissue culture for organ-on-a-chip models.",
     "note": "A list of the instruments and shared facilities available to the laboratory will be published here once the inventory has been confirmed. Facilities belonging to partner groups and institutes will be identified separately.",
     "contact": "For enquiries about equipment access or technical collaboration, please email Dr. Maity.",
     "items": []
+  },
+  "// openings": {
+    "what it is": "Currently advertised positions, shown at the top of the Join us page. When this list is empty, the page says there are no advertised openings and that enquiries are welcome.",
+    "fields": {
+      "title": "Required. Position title.",
+      "level": "Optional. e.g. \"PhD\", \"Postdoc\", \"Project fellow\".",
+      "deadline": "Optional. Closing date as YYYY-MM-DD; shown as 'Apply by ...'.",
+      "description": "Optional. One or two sentences on the project and who should apply.",
+      "url": "Optional. Link to the full advertisement.",
+      "linkLabel": "Optional. Text for that link (default: 'Details and how to apply ↗')."
+    },
+    "when a call closes": "Remove its entry here and add a news item with a category starting \"Recruitment\" so the Join us page shows it as the most recent call.",
+    "example": {
+      "title": "PhD position in organ-on-a-chip engineering",
+      "level": "PhD",
+      "deadline": "2027-01-31",
+      "description": "Doctoral project developing vascularised tumour-on-a-chip models. Suits candidates with a background in chemical or biomedical engineering.",
+      "url": "https://www.linkedin.com/company/mmbs-lab/",
+      "linkLabel": "Read the full advertisement ↗"
+    }
   },
   "openings": []
 }

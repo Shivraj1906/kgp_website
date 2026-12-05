@@ -1,4 +1,18 @@
 {
+  "// READ ME FIRST": {
+    "what this file is": "A record of the original import from the lab's earlier website, plus reference numbers used by the automatic check (node scripts/verify_site.cjs). It is not read by the website.",
+    "counts": "If you add or remove research areas, opportunity cards or member-group boxes in content.json, update the matching number under 'counts' (researchAreas, opportunities, openMemberGroups), or the developer check will report a mismatch. namedPeople is the number of people in content.json who are NOT lab members (currently the PI only).",
+    "warning": "Do not run scripts/import_lab.py: it re-imports the old website and overwrites data/content.json.",
+    "json rules": [
+      "Every key starting with // (like this one) is a comment. The website ignores it, so edit or delete it freely.",
+      "Text goes inside straight double quotes. Inside text, use typographic quotes (’ “ ”) or write \\\" for a straight double quote.",
+      "Separate items with commas. Do not put a comma after the LAST item in a list [...] or object {...}.",
+      "Numbers (such as a year) and true/false are written without quotes: \"year\": 2026, \"featured\": true.",
+      "To start a new line inside text, type \\n (only the address uses this).",
+      "Optional fields can simply be left out. You do not need to write them as empty text.",
+      "Before uploading, check the file at https://jsonlint.com or in VS Code (a red underline marks a mistake). With even one syntax error, every page shows 'Content could not be loaded'."
+    ]
+  },
   "sourceUrl": "https://mmbslab.netlify.app/",
   "retrievedAt": "2026-10-12T09:57:39.129559+00:00",
   "sections": [

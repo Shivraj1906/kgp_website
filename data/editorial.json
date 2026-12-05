@@ -1,4 +1,27 @@
 {
+  "// READ ME FIRST": {
+    "what this file is": "Reviewed wording that the maintenance script scripts/refine_content.py writes into data/content.json. The website does not read this file directly.",
+    "why it matters": "If a developer runs that script, every field listed here OVERWRITES the matching field in data/content.json. When you change one of these texts in content.json, make the same change here, or the script will undo it later.",
+    "json rules": [
+      "Every key starting with // (like this one) is a comment. The website ignores it, so edit or delete it freely.",
+      "Text goes inside straight double quotes. Inside text, use typographic quotes (’ “ ”) or write \\\" for a straight double quote.",
+      "Separate items with commas. Do not put a comma after the LAST item in a list [...] or object {...}.",
+      "Numbers (such as a year) and true/false are written without quotes: \"year\": 2026, \"featured\": true.",
+      "To start a new line inside text, type \\n (only the address uses this).",
+      "Optional fields can simply be left out. You do not need to write them as empty text.",
+      "Before uploading, check the file at https://jsonlint.com or in VS Code (a red underline marks a mistake). With even one syntax error, every page shows 'Content could not be loaded'."
+    ]
+  },
+  "// sections": {
+    "lab": "Overrides these fields of 'lab' in content.json: fullName, intro, welcome, about, mission, questions, joining, collaboration, quote, quoteAttribution, pillars, computation, aboutSource.",
+    "researchByTitle": "Research-area summaries, keyed by the area's exact title.",
+    "projectsByTitle": "Fields for the 'earlier' projects, keyed by the project's original title (its 'sourceTitle' in content.json). Do not rename the keys.",
+    "peopleByName": "The PI's profile (role, bio, biography, interests, office, links, timeline, awards), keyed by name.",
+    "publicationsByDoi": "Venue and summary for three papers, keyed by their DOI link.",
+    "opportunitiesByTitle": "Descriptions for the Join us 'Who we are looking for' cards, keyed by level.",
+    "publicationNote / newsEmptyMessage": "Same as the fields of the same name in content.json."
+  },
+  "// note": "Comment keys are kept at the top level only. Do not add // keys inside 'lab' or the other sections: the script would copy them into content.json.",
   "lab": {
     "fullName": "Microfluidics, Materials, Biointerfaces & Sensing (MMBS) Laboratory",
     "intro": "MMBS Laboratory develops microengineered tissue models, functional biomaterials and integrated sensing systems to investigate human disease, evaluate therapies and advance precision healthcare through experimental and computational engineering.",

@@ -1,126 +1,171 @@
-[
-  {
-    "name": "Shankha Banerjee",
-    "role": "Postdoctoral fellow",
-    "group": "Postdoctoral researchers",
-    "bio": "Lipid nanoparticles in targeted drug delivery",
-    "image": "assets/images/people/shankha-banerjee.jpg",
-    "email": "shankhabanerjee2012@gmail.com",
-    "links": [
-      {
-        "label": "Google Scholar",
-        "url": "https://scholar.google.com/citations?user=gXu7pnYAAAAJ&hl=en"
-      }
+{
+  "// READ ME FIRST": {
+    "what this file is": "The master list of lab members (everyone on the People page except the PI). The maintenance script scripts/refine_content.py copies this list into data/content.json, replacing the members there.",
+    "how to edit": "Make the same change here and in the 'people' list in data/content.json. The website itself reads only data/content.json, so a change made only here does not appear on the site until a developer runs scripts/refine_content.py. A change made only in content.json is undone the next time that script runs.",
+    "json rules": [
+      "Every key starting with // (like this one) is a comment. The website ignores it, so edit or delete it freely.",
+      "Text goes inside straight double quotes. Inside text, use typographic quotes (’ “ ”) or write \\\" for a straight double quote.",
+      "Separate items with commas. Do not put a comma after the LAST item in a list [...] or object {...}.",
+      "Numbers (such as a year) and true/false are written without quotes: \"year\": 2026, \"featured\": true.",
+      "To start a new line inside text, type \\n (only the address uses this).",
+      "Optional fields can simply be left out. You do not need to write them as empty text.",
+      "Before uploading, check the file at https://jsonlint.com or in VS Code (a red underline marks a mistake). With even one syntax error, every page shows 'Content could not be loaded'."
     ],
-    "source": "member-form"
+    "order": "Members appear on the People page in this order within their group."
   },
-  {
-    "name": "Sovan Chakraborty",
+  "// fields": {
+    "name": "Full name as it should appear.",
+    "role": "e.g. \"PhD scholar\", \"Postdoctoral fellow\".",
+    "group": "Section heading on the People page (\"Postdoctoral researchers\", \"PhD scholars\", ...). Use exactly the same spelling as other members of that group.",
+    "project": "Optional. Research project, shown under 'Research'.",
+    "supervisors": "Optional. Shown as 'Supervision: ...'.",
+    "bio": "One or two sentences about their work.",
+    "image": "Optional. Portrait photo in assets/images/people/, e.g. assets/images/people/jane-doe.jpg (portrait orientation, at least 700 px wide, lower-case file name). Without a photo the card shows initials. Lab-produced photos only.",
+    "email": "Optional.",
+    "links": "Optional. List of {\"label\", \"url\"}, e.g. LinkedIn, Google Scholar, CV.",
+    "source": "Always \"member-form\". Do not change."
+  },
+  "// example": {
+    "name": "Jane Doe",
     "role": "PhD scholar",
     "group": "PhD scholars",
-    "project": "Endometrium-on-a-chip",
-    "supervisors": "Prof. Koel Chaudhury and Dr. Surjendu Maity",
-    "bio": "Sovan works on endometrium-on-a-chip models for women’s health, with a focus on disease modelling and therapeutic evaluation.",
-    "image": "assets/images/people/sovan-chakraborty.jpg",
-    "email": "sovan.chakraborty.bio@gmail.com",
-    "links": [
-      {
-        "label": "LinkedIn",
-        "url": "https://www.linkedin.com/in/sovan-chakraborty-3a9925213"
-      },
-      {
-        "label": "CV",
-        "url": "https://drive.google.com/file/d/1ECUtH0BUdCYxPmNI42IaH-CTdc4TrJIc/view?usp=sharing"
-      }
-    ],
-    "source": "member-form"
-  },
-  {
-    "name": "Shaik Karishma",
-    "role": "PhD scholar",
-    "group": "PhD scholars",
-    "project": "Breast cancer-on-a-chip",
-    "supervisors": "Dr. Surjendu Maity and Prof. Suman Chakraborty",
-    "bio": "Karishma develops breast cancer-on-a-chip models for cancer modelling and therapeutic evaluation.",
-    "image": "assets/images/people/shaik-karishma.jpg",
-    "email": "karishmaed24@gmail.com",
-    "links": [
-      {
-        "label": "LinkedIn",
-        "url": "https://www.linkedin.com/in/karishma-s-165517165/"
-      },
-      {
-        "label": "CV",
-        "url": "https://drive.google.com/file/d/1sBbMX3ButHYAEzcX2UZ1ggX-EwIaBcFR/view?usp=sharing"
-      }
-    ],
-    "source": "member-form"
-  },
-  {
-    "name": "Adit Kumar Paul",
-    "role": "PhD scholar",
-    "group": "PhD scholars",
-    "project": "Lung cancer-on-a-chip",
+    "project": "Kidney-on-a-chip",
     "supervisors": "Dr. Surjendu Maity",
-    "bio": "Adit develops lung cancer microphysiological systems.",
-    "image": "assets/images/people/adit-kumar-paul.jpg",
-    "email": "amiaditbolchi1@gmail.com",
+    "bio": "Jane develops kidney-on-a-chip models for studying drug toxicity.",
+    "image": "assets/images/people/jane-doe.jpg",
+    "email": "jane.doe@example.com",
     "links": [
       {
         "label": "LinkedIn",
-        "url": "https://www.linkedin.com/in/adit-kumar-paul-31b298201"
-      },
-      {
-        "label": "CV",
-        "url": "https://drive.google.com/file/d/1KCnH__ZAV2N-Mt8iyQb0maA4s2SIKWGa/view?usp=drivesdk"
+        "url": "https://www.linkedin.com/in/jane-doe"
       }
     ],
     "source": "member-form"
   },
-  {
-    "name": "Akshatha",
-    "role": "PhD scholar",
-    "group": "PhD scholars",
-    "project": "Engineering Organ-Specific Granular Hydrogels for 3D Bioprinting",
-    "supervisors": "Dr. Surjendu Maity",
-    "bio": "Akshatha engineers organ-specific granular hydrogels for 3D bioprinting and biofabrication.",
-    "image": "assets/images/people/akshatha.jpg",
-    "email": "akshathabhandari165@gmail.com",
-    "links": [
-      {
-        "label": "LinkedIn",
-        "url": "https://www.linkedin.com/in/akshatha-bhandari01"
-      },
-      {
-        "label": "CV",
-        "url": "https://acrobat.adobe.com/id/urn:aaid:sc:AP:334309bb-5906-4973-9b66-cf088bda6ed7"
-      }
-    ],
-    "source": "member-form"
-  },
-  {
-    "name": "Parthiba Saha",
-    "role": "PhD scholar",
-    "group": "PhD scholars",
-    "project": "Gut-on-a-chip",
-    "supervisors": "Prof. Rabibrata Mukherjee and Dr. Surjendu Maity",
-    "bio": "Parthiba works on biomedical devices, with doctoral research on gut-on-a-chip models.",
-    "links": [],
-    "source": "member-form"
-  },
-  {
-    "name": "Sushobhon Ghosh",
-    "role": "Masters student",
-    "group": "Masters students",
-    "bio": "Organ-on-a-chip models",
-    "image": "assets/images/people/sushobhon-ghosh.jpg",
-    "email": "ghosh.sushobhon1994@gmail.com",
-    "links": [
-      {
-        "label": "LinkedIn",
-        "url": "https://www.linkedin.com/in/dr-sushobhon-ghosh-5b3920161"
-      }
-    ],
-    "source": "member-form"
-  }
-]
+  "members": [
+    {
+      "name": "Shankha Banerjee",
+      "role": "Postdoctoral fellow",
+      "group": "Postdoctoral researchers",
+      "bio": "Lipid nanoparticles in targeted drug delivery",
+      "image": "assets/images/people/shankha-banerjee.jpg",
+      "email": "shankhabanerjee2012@gmail.com",
+      "links": [
+        {
+          "label": "Google Scholar",
+          "url": "https://scholar.google.com/citations?user=gXu7pnYAAAAJ&hl=en"
+        }
+      ],
+      "source": "member-form"
+    },
+    {
+      "name": "Sovan Chakraborty",
+      "role": "PhD scholar",
+      "group": "PhD scholars",
+      "project": "Endometrium-on-a-chip",
+      "supervisors": "Prof. Koel Chaudhury and Dr. Surjendu Maity",
+      "bio": "Sovan works on endometrium-on-a-chip models for women’s health, with a focus on disease modelling and therapeutic evaluation.",
+      "image": "assets/images/people/sovan-chakraborty.jpg",
+      "email": "sovan.chakraborty.bio@gmail.com",
+      "links": [
+        {
+          "label": "LinkedIn",
+          "url": "https://www.linkedin.com/in/sovan-chakraborty-3a9925213"
+        },
+        {
+          "label": "CV",
+          "url": "https://drive.google.com/file/d/1ECUtH0BUdCYxPmNI42IaH-CTdc4TrJIc/view?usp=sharing"
+        }
+      ],
+      "source": "member-form"
+    },
+    {
+      "name": "Shaik Karishma",
+      "role": "PhD scholar",
+      "group": "PhD scholars",
+      "project": "Breast cancer-on-a-chip",
+      "supervisors": "Dr. Surjendu Maity and Prof. Suman Chakraborty",
+      "bio": "Karishma develops breast cancer-on-a-chip models for cancer modelling and therapeutic evaluation.",
+      "image": "assets/images/people/shaik-karishma.jpg",
+      "email": "karishmaed24@gmail.com",
+      "links": [
+        {
+          "label": "LinkedIn",
+          "url": "https://www.linkedin.com/in/karishma-s-165517165/"
+        },
+        {
+          "label": "CV",
+          "url": "https://drive.google.com/file/d/1sBbMX3ButHYAEzcX2UZ1ggX-EwIaBcFR/view?usp=sharing"
+        }
+      ],
+      "source": "member-form"
+    },
+    {
+      "name": "Adit Kumar Paul",
+      "role": "PhD scholar",
+      "group": "PhD scholars",
+      "project": "Lung cancer-on-a-chip",
+      "supervisors": "Dr. Surjendu Maity",
+      "bio": "Adit develops lung cancer microphysiological systems.",
+      "image": "assets/images/people/adit-kumar-paul.jpg",
+      "email": "amiaditbolchi1@gmail.com",
+      "links": [
+        {
+          "label": "LinkedIn",
+          "url": "https://www.linkedin.com/in/adit-kumar-paul-31b298201"
+        },
+        {
+          "label": "CV",
+          "url": "https://drive.google.com/file/d/1KCnH__ZAV2N-Mt8iyQb0maA4s2SIKWGa/view?usp=drivesdk"
+        }
+      ],
+      "source": "member-form"
+    },
+    {
+      "name": "Akshatha",
+      "role": "PhD scholar",
+      "group": "PhD scholars",
+      "project": "Engineering Organ-Specific Granular Hydrogels for 3D Bioprinting",
+      "supervisors": "Dr. Surjendu Maity",
+      "bio": "Akshatha engineers organ-specific granular hydrogels for 3D bioprinting and biofabrication.",
+      "image": "assets/images/people/akshatha.jpg",
+      "email": "akshathabhandari165@gmail.com",
+      "links": [
+        {
+          "label": "LinkedIn",
+          "url": "https://www.linkedin.com/in/akshatha-bhandari01"
+        },
+        {
+          "label": "CV",
+          "url": "https://acrobat.adobe.com/id/urn:aaid:sc:AP:334309bb-5906-4973-9b66-cf088bda6ed7"
+        }
+      ],
+      "source": "member-form"
+    },
+    {
+      "name": "Parthiba Saha",
+      "role": "PhD scholar",
+      "group": "PhD scholars",
+      "project": "Gut-on-a-chip",
+      "supervisors": "Prof. Rabibrata Mukherjee and Dr. Surjendu Maity",
+      "bio": "Parthiba works on biomedical devices, with doctoral research on gut-on-a-chip models.",
+      "links": [],
+      "source": "member-form"
+    },
+    {
+      "name": "Sushobhon Ghosh",
+      "role": "Masters student",
+      "group": "Masters students",
+      "bio": "Organ-on-a-chip models",
+      "image": "assets/images/people/sushobhon-ghosh.jpg",
+      "email": "ghosh.sushobhon1994@gmail.com",
+      "links": [
+        {
+          "label": "LinkedIn",
+          "url": "https://www.linkedin.com/in/dr-sushobhon-ghosh-5b3920161"
+        }
+      ],
+      "source": "member-form"
+    }
+  ]
+}
