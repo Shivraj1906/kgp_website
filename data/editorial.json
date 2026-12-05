@@ -37,8 +37,8 @@
       "How do flow, mechanics and cell interactions influence disease and drug response?",
       "How can integrated sensors quantify these processes?"
     ],
-    "joining": "We welcome enquiries from researchers interested in microfluidics, materials, biointerfaces and sensing, including undergraduate, postgraduate, doctoral and postdoctoral researchers. Please email Dr. Maity with your CV and a brief statement of your research interests. Doctoral admission follows IIT Kharagpur’s institutional application process.",
-    "collaboration": "For research collaboration, industry partnerships or enquiries about the laboratory’s capabilities, please email Dr. Maity with your research interests and the collaboration you have in mind.",
+    "joining": "We welcome enquiries from researchers interested in microfluidics, materials, biointerfaces and sensing, including undergraduate, postgraduate, doctoral and postdoctoral researchers. Please email Prof. Maity with your CV and a brief statement of your research interests. Doctoral admission follows IIT Kharagpur’s institutional application process.",
+    "collaboration": "For research collaboration, industry partnerships or enquiries about the laboratory’s capabilities, please email Prof. Maity with your research interests and the collaboration you have in mind.",
     "quote": "",
     "quoteAttribution": "",
     "pillars": [
@@ -161,16 +161,16 @@
       "imageLicense": "CC BY 4.0",
       "imageLicenseUrl": "https://creativecommons.org/licenses/by/4.0/",
       "imageFit": "contain",
-      "imageNote": "Figure from a review co-authored by Dr. Maity; resized, not cropped."
+      "imageNote": "Figure from a review co-authored by Prof. Maity; resized, not cropped."
     }
   },
   "peopleByName": {
-    "Dr. Surjendu Maity": {
+    "Prof. Surjendu Maity": {
       "role": "Assistant Professor (Grade-I), Department of Chemical Engineering, IIT Kharagpur · Principal Investigator",
-      "bio": "Dr. Surjendu Maity works across microfluidics, organ-on-a-chip engineering, biomaterials and biosensing. He completed his PhD in Nanotechnology at IIT Guwahati in 2021 and held postdoctoral appointments at the Terasaki Institute for Biomedical Innovation and Duke University. His research focuses on human-relevant models for disease investigation, drug evaluation and point-of-care diagnostics.",
+      "bio": "Prof. Surjendu Maity works across microfluidics, organ-on-a-chip engineering, biomaterials and biosensing. He completed his PhD in Nanotechnology at IIT Guwahati in 2021 and held postdoctoral appointments at the Terasaki Institute for Biomedical Innovation and Duke University. His research focuses on human-relevant models for disease investigation, drug evaluation and point-of-care diagnostics.",
       "biography": [
-        "Dr. Surjendu Maity is an interdisciplinary researcher working at the interface of microfluidics, organ-on-a-chip technologies, biomaterials, biosensors and translational biomedical engineering. His research focuses on developing human-relevant microphysiological systems for disease modelling, drug screening, precision medicine and point-of-care diagnostics. He obtained his PhD in Nanotechnology from the Indian Institute of Technology Guwahati and completed postdoctoral training at the Terasaki Institute for Biomedical Innovation, Los Angeles, and Duke University School of Medicine. He is Assistant Professor (Grade-I) in the Department of Chemical Engineering at the Indian Institute of Technology Kharagpur.",
-        "Dr. Maity has contributed to the development of a glioblastoma microphysiological system, vascularised tumour-on-a-chip, blood–brain barrier-on-a-chip, lymph node-on-a-chip and neurovascular unit-on-a-chip platforms. His work combines microfluidics, biomaterials, computational modelling and biosensing to study cancer progression, immunotherapy response, neurodegeneration, ageing and vascular dysfunction. He has authored over 30 peer-reviewed publications, several book chapters and patents in biomedical devices and point-of-care diagnostics, in journals including Acta Biomaterialia, Lab on a Chip, Small, Advanced Drug Delivery Reviews and Biofabrication. His work has been featured by Nature India, EurekAlert! and Medical Xpress. He is a life member of the Sustainable Biomanufacturers and Research Society (SBRS).",
+        "Prof. Surjendu Maity is an interdisciplinary researcher working at the interface of microfluidics, organ-on-a-chip technologies, biomaterials, biosensors and translational biomedical engineering. His research focuses on developing human-relevant microphysiological systems for disease modelling, drug screening, precision medicine and point-of-care diagnostics. He obtained his PhD in Nanotechnology from the Indian Institute of Technology Guwahati and completed postdoctoral training at the Terasaki Institute for Biomedical Innovation, Los Angeles, and Duke University School of Medicine. He is Assistant Professor (Grade-I) in the Department of Chemical Engineering at the Indian Institute of Technology Kharagpur.",
+        "Prof. Maity has contributed to the development of a glioblastoma microphysiological system, vascularised tumour-on-a-chip, blood–brain barrier-on-a-chip, lymph node-on-a-chip and neurovascular unit-on-a-chip platforms. His work combines microfluidics, biomaterials, computational modelling and biosensing to study cancer progression, immunotherapy response, neurodegeneration, ageing and vascular dysfunction. He has authored over 30 peer-reviewed publications, several book chapters and patents in biomedical devices and point-of-care diagnostics, in journals including Acta Biomaterialia, Lab on a Chip, Small, Advanced Drug Delivery Reviews and Biofabrication. His work has been featured by Nature India, EurekAlert! and Medical Xpress. He is a life member of the Sustainable Biomanufacturers and Research Society (SBRS).",
         "His research vision is to develop next-generation organ-on-a-chip and lab-on-a-chip platforms that integrate artificial intelligence, machine learning and advanced sensing, to accelerate drug discovery, enable personalised medicine and support translational healthcare."
       ],
       "interests": [
@@ -281,6 +281,6 @@
       "description": "Enquiries from researchers interested in biomedical chip systems are welcome."
     }
   },
-  "publicationNote": "Publications by Dr. Surjendu Maity and collaborators, including work completed before the MMBS Laboratory was established in 2026 at the Terasaki Institute, Duke University and IIT Guwahati.",
+  "publicationNote": "Publications by Prof. Surjendu Maity and collaborators, including work completed before the MMBS Laboratory was established in 2026 at the Terasaki Institute, Duke University and IIT Guwahati.",
   "newsEmptyMessage": "No announcements have been posted yet. Explore our research highlights and opportunities below."
 }

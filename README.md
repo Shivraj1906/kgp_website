@@ -110,7 +110,7 @@ Run `node --check assets/site.js` and `node scripts/verify_site.cjs` for content
 
 The site uses only media produced by the MMBS Laboratory: the lab logo, the PI portrait and member portraits. Add lab photos to `assets/images/` and reference them from `data/content.json`. Do not use stock footage or third-party reference images, even if they are openly licensed. The home-page hero is pure CSS and text, and the site has no video.
 
-The one exception is four figures, reproduced under CC BY, from Dr. Maity's own open-access papers. Their files are under `assets/images/publications/` and their records are in `data/media.json`. These figures appear on the publications page and on the vascularised-tissue research card. Remove them if only MMBS-produced figures should appear.
+The one exception is four figures, reproduced under CC BY, from Prof. Maity's own open-access papers. Their files are under `assets/images/publications/` and their records are in `data/media.json`. These figures appear on the publications page and on the vascularised-tissue research card. Remove them if only MMBS-produced figures should appear.
 
 Run `node scripts/verify_media.cjs` to enforce this policy. It fails on any image or video in `assets/` or `data/content.json` that is not lab-owned or a registered, credited publication figure.
 

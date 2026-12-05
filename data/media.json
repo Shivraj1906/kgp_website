@@ -1,6 +1,6 @@
 {
   "// READ ME FIRST": {
-    "what this file is": "The register of figures from Dr. Maity's own open-access papers that the site reuses, with their source and licence. It is not read by the website. The automatic check (node scripts/verify_media.cjs) uses it to confirm that every reused figure is credited and licensed.",
+    "what this file is": "The register of figures from Prof. Maity's own open-access papers that the site reuses, with their source and licence. It is not read by the website. The automatic check (node scripts/verify_media.cjs) uses it to confirm that every reused figure is credited and licensed.",
     "media policy": "The site shows only media produced by the MMBS Laboratory (logo, portraits, lab and gallery photos) plus the figures registered here. Do not add stock photos or images from other websites. Lab photos do not need to be registered here.",
     "json rules": [
       "Every key starting with // (like this one) is a comment. The website ignores it, so edit or delete it freely.",
@@ -21,7 +21,7 @@
     "changes": "What was done to the image (resized, cropped, ...)."
   },
   "retrieved": "2026-12-05",
-  "note": "The website shows only lab-produced media (logo and portraits) plus figures from Dr. Maity's own open-access papers, reproduced under CC BY 4.0. No stock or third-party reference imagery is used.",
+  "note": "The website shows only lab-produced media (logo and portraits) plus figures from Prof. Maity's own open-access papers, reproduced under CC BY 4.0. No stock or third-party reference imagery is used.",
   "assets": [
     {
       "files": [

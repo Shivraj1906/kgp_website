@@ -1,4 +1,4 @@
-// Media policy: only lab-produced media (logo, portraits) and registered figures from Dr. Maity's own
+// Media policy: only lab-produced media (logo, portraits) and registered figures from Prof. Maity's own
 // open-access papers. No stock or third-party reference images, and no video.
 const assert = require('node:assert/strict');
 const fs = require('node:fs');
@@ -12,7 +12,7 @@ const withoutComments = value => Array.isArray(value) ? value.map(withoutComment
 const registered = new Set(manifest.assets.flatMap(asset => asset.files));
 for (const asset of manifest.assets) {
   assert.match(asset.source, /^https:\/\/doi\.org\//, 'publication figures cite their paper');
-  assert.ok(asset.authors && /Maity/.test(asset.authors), 'figure comes from a paper co-authored by Dr. Maity');
+  assert.ok(asset.authors && /Maity/.test(asset.authors), 'figure comes from a paper co-authored by Prof. Maity');
   assert.match(asset.licenseUrl, /^https:\/\/creativecommons\.org\//);
   for (const file of asset.files) {
     assert.ok(file.startsWith('assets/images/publications/'), file + ': only publication figures are registered');

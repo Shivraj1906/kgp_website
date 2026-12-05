@@ -126,7 +126,7 @@
       "role": "PhD scholar",
       "group": "PhD scholars",
       "project": "Engineering Organ-Specific Granular Hydrogels for 3D Bioprinting",
-      "supervisors": "Dr. Surjendu Maity",
+      "supervisors": "Prof. Surjendu Maity",
       "bio": "Akshatha engineers organ-specific granular hydrogels for 3D bioprinting and biofabrication.",
       "image": "assets/images/people/akshatha.jpg",
       "email": "akshathabhandari165@gmail.com",
@@ -149,8 +149,14 @@
       "project": "Gut-on-a-chip",
       "supervisors": "Prof. Rabibrata Mukherjee and Prof. Surjendu Maity",
       "bio": "Parthiba works on biomedical devices, with doctoral research on gut-on-a-chip models.",
-      "image":"assets/images/people/Parthiba Saha.jpeg",
-      "links": [],
+      "image": "assets/images/people/parthiba-saha.jpg",
+      "email": "parthibasaha26@kgpian.iitkgp.ac.in",
+      "links": [
+        {
+          "label": "LinkedIn",
+          "url": "https://www.linkedin.com/in/parthiba-saha-167986264"
+        }
+      ],
       "source": "member-form"
     },
     {
